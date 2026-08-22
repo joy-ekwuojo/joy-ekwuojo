@@ -40,23 +40,19 @@ I am passionate about using **evidence, data, effective communication, and progr
 * Airtable
 * Google Workspace
 
-## 📁 Featured Projects
+#### 📁 Featured Projects
 
-### 📌 Public Health Program Planning
+### 🦟 [Malaria Prevention & Community Health Education Program](https://github.com/joy-ekwuojo/malaria-prevention-program)
+Independent public health program planning project focused on malaria prevention, stakeholder engagement, implementation, monitoring, and risk management.
 
-Independent project demonstrating public health needs assessment, stakeholder mapping, program objectives, implementation planning, and monitoring.
+### 📊 [Public Health Monitoring & Evaluation Framework](https://github.com/joy-ekwuojo/public-health-monitoring-evaluation)
+Independent M&E project demonstrating indicator development, KPI tracking, data quality, reporting, and evidence-based program improvement.
 
-### 📊 Monitoring & Evaluation Framework
+### 📋 [Digital Public Health Data Collection](https://github.com/joy-ekwuojo/digital-public-health-data-collection)
+Independent project demonstrating digital data collection, data quality assurance, and knowledge of KoboCollect, ODK, SurveyCTO, and DHIS2.
 
-Independent project demonstrating indicator development, targets, data sources, monitoring approaches, and evaluation planning.
-
-### 📋 Digital Public Health Data Collection
-
-Independent project demonstrating knowledge of digital data collection, data quality, and field data management using tools such as KoboCollect and ODK.
-
-### 📈 Public Health Data Dashboard
-
-Independent project demonstrating the use of data visualization to support public health program monitoring and evidence-based decision-making.
+### 📈 [Public Health Data Dashboard](https://github.com/joy-ekwuojo/public-health-data-dashboard)
+Independent data visualization project demonstrating program monitoring, trend analysis, KPI tracking, and evidence-based decision-making.
 
 ## 💼 Professional Experience
 
