@@ -42,10 +42,12 @@ I am passionate about using **evidence, data, effective communication, and progr
 
 #### 📁 Featured Projects
 
-### 🦟 [Malaria Prevention & Community Health Education Program](https://github.com/joy-ekwuojo/malaria-prevention-program)
+### 🦟 [Malaria Prevention & Community Health Education Program](https://github.com/joy-ekwuojo/Malaria---Prevention---Program)
+
 Independent public health program planning project focused on malaria prevention, stakeholder engagement, implementation, monitoring, and risk management.
 
-### 📊 [Public Health Monitoring & Evaluation Framework](https://github.com/joy-ekwuojo/public-health-monitoring-evaluation)
+### 📊 [Public Health Monitoring & Evaluation Framework](https://github.com/joy-ekwuojo/Public-Health---Monitoring---Evaluation)
+
 Independent M&E project demonstrating indicator development, KPI tracking, data quality, reporting, and evidence-based program improvement.
 
 ### 📋 [Digital Public Health Data Collection](https://github.com/joy-ekwuojo/digital-public-health-data-collection)
